@@ -1,0 +1,12 @@
+== Physical Plan ==
+AdaptiveSparkPlan isFinalPlan=false
++- HashAggregate(keys=[], functions=[count(1), avg(trip_distance#4)])
+   +- Exchange SinglePartition, ENSURE_REQUIREMENTS, [plan_id=15]
+      +- HashAggregate(keys=[], functions=[partial_count(1), partial_avg(trip_distance#4)])
+         +- Project [trip_distance#4]
+            +- Filter ((isnotnull(tpep_pickup_datetime#1) AND (year(cast(tpep_pickup_datetime#1 as date)) = 2024)) AND (month(cast(tpep_pickup_datetime#1 as date)) = 3))
+               +- FileScan parquet [tpep_pickup_datetime#1,trip_distance#4] Batched: true, DataFilters: [isnotnull(tpep_pickup_datetime#1), (year(cast(tpep_pickup_datetime#1 as date)) = 2024), (month(c..., Format: Parquet, Location: InMemoryFileIndex(1 paths)[s3a://taxi/parquet], PartitionFilters: [], PushedFilters: [IsNotNull(tpep_pickup_datetime)], ReadSchema: struct<tpep_pickup_datetime:timestamp_ntz,trip_distance:double>
+
+
+trips: 3582611
+mean: 4.5174

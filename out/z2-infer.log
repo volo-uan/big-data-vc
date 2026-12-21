@@ -1,0 +1,211 @@
+26/12/09 10:32:25 INFO SparkContext: Running Spark version 3.5.9
+26/12/09 10:32:25 INFO SparkContext: OS info Linux, 6.18.58.1-microsoft-standard-WSL2, amd64
+26/12/09 10:32:25 INFO SparkContext: Java version 11.0.28
+26/12/09 10:32:25 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/09 10:32:26 INFO ResourceUtils: ==============================================================
+26/12/09 10:32:26 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/09 10:32:26 INFO ResourceUtils: ==============================================================
+26/12/09 10:32:26 INFO SparkContext: Submitted application: z2-schema
+26/12/09 10:32:26 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/09 10:32:26 INFO ResourceProfile: Limiting resource is cpus at 1 tasks per executor
+26/12/09 10:32:26 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/09 10:32:26 INFO SecurityManager: Changing view acls to: hadoop
+26/12/09 10:32:26 INFO SecurityManager: Changing modify acls to: hadoop
+26/12/09 10:32:26 INFO SecurityManager: Changing view acls groups to: 
+26/12/09 10:32:26 INFO SecurityManager: Changing modify acls groups to: 
+26/12/09 10:32:26 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: hadoop; groups with view permissions: EMPTY; users with modify permissions: hadoop; groups with modify permissions: EMPTY
+26/12/09 10:32:28 INFO Utils: Successfully started service 'sparkDriver' on port 45865.
+26/12/09 10:32:28 INFO SparkEnv: Registering MapOutputTracker
+26/12/09 10:32:28 INFO SparkEnv: Registering BlockManagerMaster
+26/12/09 10:32:28 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/09 10:32:28 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/09 10:32:28 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/09 10:32:28 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-badc6bd3-113f-4ad9-8a79-ed374561c435
+26/12/09 10:32:28 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/12/09 10:32:28 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/09 10:32:29 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/09 10:32:29 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/09 10:32:29 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/12/09 10:32:29 INFO TransportClientFactory: Successfully created connection to spark-master/172.19.0.7:7077 after 128 ms (0 ms spent in bootstraps)
+26/12/09 10:32:30 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261209103230-0004
+26/12/09 10:32:30 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261209103230-0004/0 on worker-20261209100658-spark-worker-1-43205 (spark-worker-1:43205) with 1 core(s)
+26/12/09 10:32:30 INFO StandaloneSchedulerBackend: Granted executor ID app-20261209103230-0004/0 on hostPort spark-worker-1:43205 with 1 core(s), 1024.0 MiB RAM
+26/12/09 10:32:30 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261209103230-0004/1 on worker-20261209100658-spark-worker-2-43349 (spark-worker-2:43349) with 1 core(s)
+26/12/09 10:32:30 INFO StandaloneSchedulerBackend: Granted executor ID app-20261209103230-0004/1 on hostPort spark-worker-2:43349 with 1 core(s), 1024.0 MiB RAM
+26/12/09 10:32:30 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 39285.
+26/12/09 10:32:30 INFO NettyBlockTransferService: Server created on spark-client:39285
+26/12/09 10:32:30 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/09 10:32:30 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261209103230-0004/1 is now RUNNING
+26/12/09 10:32:30 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261209103230-0004/0 is now RUNNING
+26/12/09 10:32:30 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, spark-client, 39285, None)
+26/12/09 10:32:30 INFO BlockManagerMasterEndpoint: Registering block manager spark-client:39285 with 434.4 MiB RAM, BlockManagerId(driver, spark-client, 39285, None)
+26/12/09 10:32:30 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, spark-client, 39285, None)
+26/12/09 10:32:30 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, spark-client, 39285, None)
+26/12/09 10:32:33 INFO MetricsConfig: Loaded properties from hadoop-metrics2.properties
+26/12/09 10:32:33 INFO MetricsSystemImpl: Scheduled Metric snapshot period at 10 second(s).
+26/12/09 10:32:33 INFO MetricsSystemImpl: s3a-file-system metrics system started
+26/12/09 10:32:40 INFO SingleEventLogFileWriter: Logging events to s3a://spark-logs/events/app-20261209103230-0004.inprogress
+26/12/09 10:32:41 WARN S3ABlockOutputStream: Application invoked the Syncable API against stream writing to events/app-20261209103230-0004.inprogress. This is unsupported
+26/12/09 10:32:42 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+26/12/09 10:32:43 INFO SharedState: Setting hive.metastore.warehouse.dir ('null') to the value of spark.sql.warehouse.dir.
+26/12/09 10:32:43 INFO SharedState: Warehouse path is 'file:/opt/hadoop/spark-warehouse'.
+26/12/09 10:32:52 INFO InMemoryFileIndex: It took 399 ms to list leaf files for 1 paths.
+26/12/09 10:32:52 INFO InMemoryFileIndex: It took 77 ms to list leaf files for 1 paths.
+26/12/09 10:32:55 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.19.0.6:49264) with ID 1,  ResourceProfileId 0
+26/12/09 10:32:55 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.19.0.5:53700) with ID 0,  ResourceProfileId 0
+26/12/09 10:32:56 INFO BlockManagerMasterEndpoint: Registering block manager spark-worker-2:36049 with 434.4 MiB RAM, BlockManagerId(1, spark-worker-2, 36049, None)
+26/12/09 10:32:56 INFO BlockManagerMasterEndpoint: Registering block manager spark-worker-1:35301 with 434.4 MiB RAM, BlockManagerId(0, spark-worker-1, 35301, None)
+26/12/09 10:33:02 INFO FileSourceStrategy: Pushed Filters: 
+26/12/09 10:33:02 INFO FileSourceStrategy: Post-Scan Filters: (length(trim(value#0, None)) > 0)
+26/12/09 10:33:04 INFO CodeGenerator: Code generated in 1240.832941 ms
+26/12/09 10:33:05 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 202.0 KiB, free 434.2 MiB)
+26/12/09 10:33:05 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 35.0 KiB, free 434.2 MiB)
+26/12/09 10:33:05 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on spark-client:39285 (size: 35.0 KiB, free: 434.4 MiB)
+26/12/09 10:33:05 INFO SparkContext: Created broadcast 0 from csv at NativeMethodAccessorImpl.java:0
+26/12/09 10:33:05 INFO FileSourceScanExec: Planning scan with bin packing, max size: 134217728 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/09 10:33:05 INFO SparkContext: Starting job: csv at NativeMethodAccessorImpl.java:0
+26/12/09 10:33:05 INFO DAGScheduler: Got job 0 (csv at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/09 10:33:05 INFO DAGScheduler: Final stage: ResultStage 0 (csv at NativeMethodAccessorImpl.java:0)
+26/12/09 10:33:05 INFO DAGScheduler: Parents of final stage: List()
+26/12/09 10:33:05 INFO DAGScheduler: Missing parents: List()
+26/12/09 10:33:05 INFO DAGScheduler: Submitting ResultStage 0 (MapPartitionsRDD[3] at csv at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/09 10:33:05 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 13.5 KiB, free 434.2 MiB)
+26/12/09 10:33:05 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 6.4 KiB, free 434.1 MiB)
+26/12/09 10:33:05 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on spark-client:39285 (size: 6.4 KiB, free: 434.4 MiB)
+26/12/09 10:33:05 INFO SparkContext: Created broadcast 1 from broadcast at DAGScheduler.scala:1611
+26/12/09 10:33:05 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 0 (MapPartitionsRDD[3] at csv at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/09 10:33:06 INFO TaskSchedulerImpl: Adding task set 0.0 with 1 tasks resource profile 0
+26/12/09 10:33:06 INFO TaskSetManager: Starting task 0.0 in stage 0.0 (TID 0) (spark-worker-2, executor 1, partition 0, PROCESS_LOCAL, 9608 bytes) 
+26/12/09 10:33:07 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on spark-worker-2:36049 (size: 6.4 KiB, free: 434.4 MiB)
+26/12/09 10:33:09 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on spark-worker-2:36049 (size: 35.0 KiB, free: 434.4 MiB)
+26/12/09 10:33:14 INFO TaskSetManager: Finished task 0.0 in stage 0.0 (TID 0) in 8482 ms on spark-worker-2 (executor 1) (1/1)
+26/12/09 10:33:14 INFO TaskSchedulerImpl: Removed TaskSet 0.0, whose tasks have all completed, from pool 
+26/12/09 10:33:14 INFO DAGScheduler: ResultStage 0 (csv at NativeMethodAccessorImpl.java:0) finished in 8.858 s
+26/12/09 10:33:14 INFO DAGScheduler: Job 0 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/09 10:33:14 INFO TaskSchedulerImpl: Killing all running tasks in stage 0: Stage finished
+26/12/09 10:33:14 INFO DAGScheduler: Job 0 finished: csv at NativeMethodAccessorImpl.java:0, took 8.989784 s
+26/12/09 10:33:14 INFO CodeGenerator: Code generated in 33.567599 ms
+26/12/09 10:33:15 INFO FileSourceStrategy: Pushed Filters: 
+26/12/09 10:33:15 INFO FileSourceStrategy: Post-Scan Filters: 
+26/12/09 10:33:15 INFO MemoryStore: Block broadcast_2 stored as values in memory (estimated size 202.0 KiB, free 434.0 MiB)
+26/12/09 10:33:15 INFO BlockManagerInfo: Removed broadcast_1_piece0 on spark-client:39285 in memory (size: 6.4 KiB, free: 434.4 MiB)
+26/12/09 10:33:15 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 35.0 KiB, free 433.9 MiB)
+26/12/09 10:33:15 INFO BlockManagerInfo: Added broadcast_2_piece0 in memory on spark-client:39285 (size: 35.0 KiB, free: 434.3 MiB)
+26/12/09 10:33:15 INFO SparkContext: Created broadcast 2 from csv at NativeMethodAccessorImpl.java:0
+26/12/09 10:33:15 INFO FileSourceScanExec: Planning scan with bin packing, max size: 134217728 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/09 10:33:15 INFO BlockManagerInfo: Removed broadcast_1_piece0 on spark-worker-2:36049 in memory (size: 6.4 KiB, free: 434.4 MiB)
+26/12/09 10:33:15 INFO SparkContext: Starting job: csv at NativeMethodAccessorImpl.java:0
+26/12/09 10:33:15 INFO DAGScheduler: Got job 1 (csv at NativeMethodAccessorImpl.java:0) with 3 output partitions
+26/12/09 10:33:15 INFO DAGScheduler: Final stage: ResultStage 1 (csv at NativeMethodAccessorImpl.java:0)
+26/12/09 10:33:15 INFO DAGScheduler: Parents of final stage: List()
+26/12/09 10:33:15 INFO DAGScheduler: Missing parents: List()
+26/12/09 10:33:15 INFO DAGScheduler: Submitting ResultStage 1 (MapPartitionsRDD[9] at csv at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/09 10:33:15 INFO MemoryStore: Block broadcast_3 stored as values in memory (estimated size 28.5 KiB, free 433.9 MiB)
+26/12/09 10:33:15 INFO MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 13.2 KiB, free 433.9 MiB)
+26/12/09 10:33:15 INFO BlockManagerInfo: Added broadcast_3_piece0 in memory on spark-client:39285 (size: 13.2 KiB, free: 434.3 MiB)
+26/12/09 10:33:15 INFO SparkContext: Created broadcast 3 from broadcast at DAGScheduler.scala:1611
+26/12/09 10:33:15 INFO DAGScheduler: Submitting 3 missing tasks from ResultStage 1 (MapPartitionsRDD[9] at csv at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0, 1, 2))
+26/12/09 10:33:15 INFO TaskSchedulerImpl: Adding task set 1.0 with 3 tasks resource profile 0
+26/12/09 10:33:15 INFO TaskSetManager: Starting task 0.0 in stage 1.0 (TID 1) (spark-worker-2, executor 1, partition 0, PROCESS_LOCAL, 9608 bytes) 
+26/12/09 10:33:15 INFO TaskSetManager: Starting task 1.0 in stage 1.0 (TID 2) (spark-worker-1, executor 0, partition 1, PROCESS_LOCAL, 9608 bytes) 
+26/12/09 10:33:15 INFO BlockManagerInfo: Removed broadcast_0_piece0 on spark-client:39285 in memory (size: 35.0 KiB, free: 434.4 MiB)
+26/12/09 10:33:15 INFO BlockManagerInfo: Removed broadcast_0_piece0 on spark-worker-2:36049 in memory (size: 35.0 KiB, free: 434.4 MiB)
+26/12/09 10:33:15 INFO BlockManagerInfo: Added broadcast_3_piece0 in memory on spark-worker-2:36049 (size: 13.2 KiB, free: 434.4 MiB)
+26/12/09 10:33:17 INFO BlockManagerInfo: Added broadcast_3_piece0 in memory on spark-worker-1:35301 (size: 13.2 KiB, free: 434.4 MiB)
+26/12/09 10:33:22 INFO BlockManagerInfo: Added broadcast_2_piece0 in memory on spark-worker-2:36049 (size: 35.0 KiB, free: 434.4 MiB)
+26/12/09 10:33:29 INFO BlockManagerInfo: Added broadcast_2_piece0 in memory on spark-worker-1:35301 (size: 35.0 KiB, free: 434.4 MiB)
+26/12/09 10:33:36 INFO TaskSetManager: Starting task 2.0 in stage 1.0 (TID 3) (spark-worker-2, executor 1, partition 2, PROCESS_LOCAL, 9608 bytes) 
+26/12/09 10:33:36 INFO TaskSetManager: Finished task 0.0 in stage 1.0 (TID 1) in 21284 ms on spark-worker-2 (executor 1) (1/3)
+26/12/09 10:33:41 INFO TaskSetManager: Finished task 2.0 in stage 1.0 (TID 3) in 4835 ms on spark-worker-2 (executor 1) (2/3)
+26/12/09 10:33:47 INFO TaskSetManager: Finished task 1.0 in stage 1.0 (TID 2) in 32033 ms on spark-worker-1 (executor 0) (3/3)
+26/12/09 10:33:47 INFO TaskSchedulerImpl: Removed TaskSet 1.0, whose tasks have all completed, from pool 
+26/12/09 10:33:47 INFO DAGScheduler: ResultStage 1 (csv at NativeMethodAccessorImpl.java:0) finished in 32.104 s
+26/12/09 10:33:47 INFO DAGScheduler: Job 1 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/09 10:33:47 INFO TaskSchedulerImpl: Killing all running tasks in stage 1: Stage finished
+26/12/09 10:33:47 INFO DAGScheduler: Job 1 finished: csv at NativeMethodAccessorImpl.java:0, took 32.122788 s
+26/12/09 10:33:48 INFO FileSourceStrategy: Pushed Filters: 
+26/12/09 10:33:48 INFO FileSourceStrategy: Post-Scan Filters: 
+26/12/09 10:33:48 INFO BlockManagerInfo: Removed broadcast_3_piece0 on spark-client:39285 in memory (size: 13.2 KiB, free: 434.4 MiB)
+26/12/09 10:33:48 INFO BlockManagerInfo: Removed broadcast_3_piece0 on spark-worker-2:36049 in memory (size: 13.2 KiB, free: 434.4 MiB)
+26/12/09 10:33:48 INFO BlockManagerInfo: Removed broadcast_3_piece0 on spark-worker-1:35301 in memory (size: 13.2 KiB, free: 434.4 MiB)
+26/12/09 10:33:48 INFO CodeGenerator: Code generated in 331.10509 ms
+26/12/09 10:33:48 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 201.9 KiB, free 434.0 MiB)
+26/12/09 10:33:49 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 35.1 KiB, free 433.9 MiB)
+26/12/09 10:33:49 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on spark-client:39285 (size: 35.1 KiB, free: 434.3 MiB)
+26/12/09 10:33:49 INFO SparkContext: Created broadcast 4 from collect at /src/z2_schema.py:59
+26/12/09 10:33:49 INFO FileSourceScanExec: Planning scan with bin packing, max size: 134217728 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/09 10:33:49 INFO BlockManagerInfo: Removed broadcast_2_piece0 on spark-client:39285 in memory (size: 35.0 KiB, free: 434.4 MiB)
+26/12/09 10:33:49 INFO BlockManagerInfo: Removed broadcast_2_piece0 on spark-worker-2:36049 in memory (size: 35.0 KiB, free: 434.4 MiB)
+26/12/09 10:33:49 INFO BlockManagerInfo: Removed broadcast_2_piece0 on spark-worker-1:35301 in memory (size: 35.0 KiB, free: 434.4 MiB)
+26/12/09 10:33:49 INFO DAGScheduler: Registering RDD 13 (collect at /src/z2_schema.py:59) as input to shuffle 0
+26/12/09 10:33:49 INFO DAGScheduler: Got map stage job 2 (collect at /src/z2_schema.py:59) with 3 output partitions
+26/12/09 10:33:49 INFO DAGScheduler: Final stage: ShuffleMapStage 2 (collect at /src/z2_schema.py:59)
+26/12/09 10:33:49 INFO DAGScheduler: Parents of final stage: List()
+26/12/09 10:33:49 INFO DAGScheduler: Missing parents: List()
+26/12/09 10:33:49 INFO DAGScheduler: Submitting ShuffleMapStage 2 (MapPartitionsRDD[13] at collect at /src/z2_schema.py:59), which has no missing parents
+26/12/09 10:33:49 INFO MemoryStore: Block broadcast_5 stored as values in memory (estimated size 44.4 KiB, free 434.1 MiB)
+26/12/09 10:33:49 INFO MemoryStore: Block broadcast_5_piece0 stored as bytes in memory (estimated size 20.6 KiB, free 434.1 MiB)
+26/12/09 10:33:49 INFO BlockManagerInfo: Added broadcast_5_piece0 in memory on spark-client:39285 (size: 20.6 KiB, free: 434.3 MiB)
+26/12/09 10:33:49 INFO SparkContext: Created broadcast 5 from broadcast at DAGScheduler.scala:1611
+26/12/09 10:33:49 INFO DAGScheduler: Submitting 3 missing tasks from ShuffleMapStage 2 (MapPartitionsRDD[13] at collect at /src/z2_schema.py:59) (first 15 tasks are for partitions Vector(0, 1, 2))
+26/12/09 10:33:49 INFO TaskSchedulerImpl: Adding task set 2.0 with 3 tasks resource profile 0
+26/12/09 10:33:49 INFO TaskSetManager: Starting task 0.0 in stage 2.0 (TID 4) (spark-worker-2, executor 1, partition 0, PROCESS_LOCAL, 9597 bytes) 
+26/12/09 10:33:49 INFO TaskSetManager: Starting task 1.0 in stage 2.0 (TID 5) (spark-worker-1, executor 0, partition 1, PROCESS_LOCAL, 9597 bytes) 
+26/12/09 10:33:49 INFO BlockManagerInfo: Added broadcast_5_piece0 in memory on spark-worker-2:36049 (size: 20.6 KiB, free: 434.4 MiB)
+26/12/09 10:33:49 INFO BlockManagerInfo: Added broadcast_5_piece0 in memory on spark-worker-1:35301 (size: 20.6 KiB, free: 434.4 MiB)
+26/12/09 10:33:51 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on spark-worker-2:36049 (size: 35.1 KiB, free: 434.3 MiB)
+26/12/09 10:33:52 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on spark-worker-1:35301 (size: 35.1 KiB, free: 434.3 MiB)
+26/12/09 10:34:01 INFO TaskSetManager: Starting task 2.0 in stage 2.0 (TID 6) (spark-worker-2, executor 1, partition 2, PROCESS_LOCAL, 9597 bytes) 
+26/12/09 10:34:01 INFO TaskSetManager: Finished task 0.0 in stage 2.0 (TID 4) in 11805 ms on spark-worker-2 (executor 1) (1/3)
+26/12/09 10:34:01 INFO TaskSetManager: Finished task 1.0 in stage 2.0 (TID 5) in 12041 ms on spark-worker-1 (executor 0) (2/3)
+26/12/09 10:34:02 INFO TaskSetManager: Finished task 2.0 in stage 2.0 (TID 6) in 1733 ms on spark-worker-2 (executor 1) (3/3)
+26/12/09 10:34:02 INFO TaskSchedulerImpl: Removed TaskSet 2.0, whose tasks have all completed, from pool 
+26/12/09 10:34:02 INFO DAGScheduler: ShuffleMapStage 2 (collect at /src/z2_schema.py:59) finished in 13.560 s
+26/12/09 10:34:02 INFO DAGScheduler: looking for newly runnable stages
+26/12/09 10:34:02 INFO DAGScheduler: running: Set()
+26/12/09 10:34:02 INFO DAGScheduler: waiting: Set()
+26/12/09 10:34:02 INFO DAGScheduler: failed: Set()
+26/12/09 10:34:03 INFO ShufflePartitionsUtil: For shuffle(0), advisory target size: 67108864, actual target size 1048576, minimum partition size: 1048576
+26/12/09 10:34:03 INFO HashAggregateExec: spark.sql.codegen.aggregate.map.twolevel.enabled is set to true, but current version of codegened fast hashmap does not support this aggregate.
+26/12/09 10:34:03 INFO CodeGenerator: Code generated in 59.110229 ms
+26/12/09 10:34:03 INFO SparkContext: Starting job: collect at /src/z2_schema.py:59
+26/12/09 10:34:03 INFO DAGScheduler: Got job 3 (collect at /src/z2_schema.py:59) with 1 output partitions
+26/12/09 10:34:03 INFO DAGScheduler: Final stage: ResultStage 4 (collect at /src/z2_schema.py:59)
+26/12/09 10:34:03 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 3)
+26/12/09 10:34:03 INFO DAGScheduler: Missing parents: List()
+26/12/09 10:34:03 INFO DAGScheduler: Submitting ResultStage 4 (MapPartitionsRDD[16] at collect at /src/z2_schema.py:59), which has no missing parents
+26/12/09 10:34:03 INFO MemoryStore: Block broadcast_6 stored as values in memory (estimated size 48.1 KiB, free 434.1 MiB)
+26/12/09 10:34:03 INFO MemoryStore: Block broadcast_6_piece0 stored as bytes in memory (estimated size 22.2 KiB, free 434.0 MiB)
+26/12/09 10:34:03 INFO BlockManagerInfo: Added broadcast_6_piece0 in memory on spark-client:39285 (size: 22.2 KiB, free: 434.3 MiB)
+26/12/09 10:34:03 INFO SparkContext: Created broadcast 6 from broadcast at DAGScheduler.scala:1611
+26/12/09 10:34:03 INFO BlockManagerInfo: Removed broadcast_5_piece0 on spark-client:39285 in memory (size: 20.6 KiB, free: 434.3 MiB)
+26/12/09 10:34:03 INFO BlockManagerInfo: Removed broadcast_5_piece0 on spark-worker-2:36049 in memory (size: 20.6 KiB, free: 434.4 MiB)
+26/12/09 10:34:03 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 4 (MapPartitionsRDD[16] at collect at /src/z2_schema.py:59) (first 15 tasks are for partitions Vector(0))
+26/12/09 10:34:03 INFO TaskSchedulerImpl: Adding task set 4.0 with 1 tasks resource profile 0
+26/12/09 10:34:03 INFO BlockManagerInfo: Removed broadcast_5_piece0 on spark-worker-1:35301 in memory (size: 20.6 KiB, free: 434.4 MiB)
+26/12/09 10:34:03 INFO TaskSetManager: Starting task 0.0 in stage 4.0 (TID 7) (spark-worker-1, executor 0, partition 0, NODE_LOCAL, 9003 bytes) 
+26/12/09 10:34:03 INFO BlockManagerInfo: Added broadcast_6_piece0 in memory on spark-worker-1:35301 (size: 22.2 KiB, free: 434.3 MiB)
+26/12/09 10:34:04 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 0 to 172.19.0.5:53700
+26/12/09 10:34:04 INFO TaskSetManager: Finished task 0.0 in stage 4.0 (TID 7) in 1294 ms on spark-worker-1 (executor 0) (1/1)
+26/12/09 10:34:04 INFO TaskSchedulerImpl: Removed TaskSet 4.0, whose tasks have all completed, from pool 
+26/12/09 10:34:04 INFO DAGScheduler: ResultStage 4 (collect at /src/z2_schema.py:59) finished in 1.402 s
+26/12/09 10:34:05 INFO DAGScheduler: Job 3 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/09 10:34:05 INFO TaskSchedulerImpl: Killing all running tasks in stage 4: Stage finished
+26/12/09 10:34:05 INFO DAGScheduler: Job 3 finished: collect at /src/z2_schema.py:59, took 1.491893 s
+26/12/09 10:34:05 INFO SparkContext: SparkContext is stopping with exitCode 0.
+26/12/09 10:34:05 INFO SparkUI: Stopped Spark web UI at http://spark-client:4040
+26/12/09 10:34:05 INFO StandaloneSchedulerBackend: Shutting down all executors
+26/12/09 10:34:05 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Asking each executor to shut down
+26/12/09 10:34:06 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+26/12/09 10:34:06 INFO MemoryStore: MemoryStore cleared
+26/12/09 10:34:06 INFO BlockManager: BlockManager stopped
+26/12/09 10:34:06 INFO BlockManagerMaster: BlockManagerMaster stopped
+26/12/09 10:34:06 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+26/12/09 10:34:06 INFO SparkContext: Successfully stopped SparkContext
+26/12/09 10:34:06 INFO ShutdownHookManager: Shutdown hook called
+26/12/09 10:34:06 INFO ShutdownHookManager: Deleting directory /tmp/spark-bb92efc5-9131-4553-adfa-fad21ac5019e/pyspark-3e2faccc-fdf9-411f-9b72-f6fd15679d15
+26/12/09 10:34:06 INFO ShutdownHookManager: Deleting directory /tmp/spark-fe0d1b01-bf04-4cd8-9597-350fb82970da
+26/12/09 10:34:06 INFO ShutdownHookManager: Deleting directory /tmp/spark-bb92efc5-9131-4553-adfa-fad21ac5019e
+26/12/09 10:34:06 INFO MetricsSystemImpl: Stopping s3a-file-system metrics system...
+26/12/09 10:34:06 INFO MetricsSystemImpl: s3a-file-system metrics system stopped.
+26/12/09 10:34:06 INFO MetricsSystemImpl: s3a-file-system metrics system shutdown complete.

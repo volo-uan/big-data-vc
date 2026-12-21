@@ -1,0 +1,35 @@
+== Physical Plan ==
+AdaptiveSparkPlan isFinalPlan=false
++- Sort [trips#135L DESC NULLS LAST], true, 0
+   +- Exchange rangepartitioning(trips#135L DESC NULLS LAST, 200), ENSURE_REQUIREMENTS, [plan_id=67]
+      +- ObjectHashAggregate(keys=[Borough#56], functions=[count(1), percentile(trip_distance#4, 0.5, 1, 0, 0, false)])
+         +- Exchange hashpartitioning(Borough#56, 200), ENSURE_REQUIREMENTS, [plan_id=64]
+            +- ObjectHashAggregate(keys=[Borough#56], functions=[partial_count(1), partial_percentile(trip_distance#4, 0.5, 1, 0, 0, false)])
+               +- Project [trip_distance#4, Borough#56]
+                  +- BroadcastHashJoin [PULocationID#7], [LocationID#55], Inner, BuildRight, false
+                     :- Filter isnotnull(PULocationID#7)
+                     :  +- FileScan parquet [trip_distance#4,PULocationID#7] Batched: true, DataFilters: [isnotnull(PULocationID#7)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[s3a://taxi/parquet], PartitionFilters: [], PushedFilters: [IsNotNull(PULocationID)], ReadSchema: struct<trip_distance:double,PULocationID:int>
+                     +- BroadcastExchange HashedRelationBroadcastMode(List(cast(input[0, int, false] as bigint)),false), [plan_id=59]
+                        +- Filter isnotnull(LocationID#55)
+                           +- FileScan csv [LocationID#55,Borough#56] Batched: false, DataFilters: [isnotnull(LocationID#55)], Format: CSV, Location: InMemoryFileIndex(1 paths)[s3a://taxi/zones/taxi_zone_lookup.csv], PartitionFilters: [], PushedFilters: [IsNotNull(LocationID)], ReadSchema: struct<LocationID:int,Borough:string>
+
+
+Manhattan	36402062	1.60
+Queens	3887112	11.00
+Brooklyn	600018	4.05
+Bronx	126556	6.00
+Unknown	122200	1.70
+N/A	24001	0.00
+EWR	5940	0.00
+Staten Island	1831	7.60
+
+JFK Airport	1989994
+Upper East Side South	1915441
+Midtown Center	1914607
+Upper East Side North	1729896
+Midtown East	1418847
+Times Sq/Theatre District	1391159
+Penn Station/Madison Sq West	1362156
+Lincoln Square East	1314690
+LaGuardia Airport	1295508
+Murray Hill	1176583
